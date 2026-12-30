@@ -1,26 +1,31 @@
-/**
- * Lightweight type guards and string coercion helpers.
- */
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) Matthew & Contributors — Free Software (GNU GPLv3)
 
-export function isString(value) {
+// 1p
+// (none)
+
+// 2p
+// (none)
+
+// 3p
+// (none)
+
+export function is_string(value) {
     return typeof value === 'string' || value instanceof String
 }
 
-export function isFunction(value) {
+export function is_function(value) {
     return typeof value === 'function'
 }
 
-export function isPlainObject(value) {
+export function is_plain_object(value) {
     return value !== null && typeof value === 'object' && !Array.isArray(value)
 }
 
-/**
- * Format arbitrary log arguments into a single string when text output is needed.
- */
-export function formatArgs(args) {
+export function is_format_args(args) {
     return args
         .map((arg) => {
-            if (isString(arg)) return String(arg)
+            if (is_string(arg)) return String(arg)
             if (arg instanceof Error) return arg.stack || `${arg.name}: ${arg.message}`
             if (typeof arg === 'object' && arg !== null) {
                 try {

@@ -2,17 +2,19 @@
   "name": "lib-mjs",
   "version": "1.0.0",
   "type": "module",
-  "license": "GPL-3.0",
+  "license": "GPL-3.0-or-later",
   "author": "mattbis",
-  "description": "Second-party .mjs libraries and utilities",
+  "description": "Second-party .mjs libraries and utilities following lib-agent conventions",
   "exports": {
     "./logger": "./src-mjs.dev/lib/logger/index.mjs",
-    "./env": "./src-mjs.dev/lib/env.mjs",
-    "./ansi": "./src-mjs.dev/lib/ansi.mjs",
-    "./buffer": "./src-mjs.dev/lib/circular-buffer.mjs",
-    "./is": "./src-mjs.dev/lib/is.mjs"
+    "./host": "./src-mjs.dev/lib/host/libmjs_env.mjs",
+    "./ansi": "./src-mjs.dev/lib/ansi/libmjs_ansi.mjs",
+    "./buffer": "./src-mjs.dev/lib/buffer/libmjs_CircularBuffer.mjs",
+    "./is": "./src-mjs.dev/lib/is/libmjs_is.mjs",
+    "./arg": "./src-mjs.dev/lib/arg/libmjs_arg.mjs",
+    "./invariant": "./src-mjs.dev/lib/internal/libmjs_invariant.mjs"
   },
   "scripts": {
-    "test": "node --test test/*.test.mjs"
+    "test": "node --test src-mjs.testing/*.test.mjs"
   }
 }
