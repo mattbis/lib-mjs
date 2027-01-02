@@ -19,6 +19,8 @@
     "./fs": "./src-mjs.dev/lib/fs/libmjs_fs.mjs",
     "./db": "./src-mjs.dev/lib/db/libmjs_sqlite.mjs",
     "./git": "./src-mjs.dev/lib/git/libmjs_git.mjs",
+    "./identity": "./src-mjs.dev/lib/identity/libmjs_object_identity.mjs",
+    "./object-identity": "./src-mjs.dev/lib/identity/libmjs_object_identity.mjs",
     "./runtime": "./src-mjs.dev/lib/runtime/libmjs_single_instance.mjs",
     "./single-instance": "./src-mjs.dev/lib/runtime/libmjs_single_instance.mjs"
   },
