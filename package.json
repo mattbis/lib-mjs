@@ -18,7 +18,9 @@
     "./str": "./src-mjs.dev/lib/str/libmjs_str.mjs",
     "./fs": "./src-mjs.dev/lib/fs/libmjs_fs.mjs",
     "./db": "./src-mjs.dev/lib/db/libmjs_sqlite.mjs",
-    "./git": "./src-mjs.dev/lib/git/libmjs_git.mjs"
+    "./git": "./src-mjs.dev/lib/git/libmjs_git.mjs",
+    "./runtime": "./src-mjs.dev/lib/runtime/libmjs_single_instance.mjs",
+    "./single-instance": "./src-mjs.dev/lib/runtime/libmjs_single_instance.mjs"
   },
   "scripts": {
     "test": "node --test src-mjs.testing/*.test.mjs"

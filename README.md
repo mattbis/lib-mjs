@@ -18,5 +18,6 @@ Second-party `.mjs` libraries and utilities.
 - `src-mjs.dev/lib/fs/` — filesystem existence, metadata & recursive directory walker ([`libmjs_fs.mjs`](src-mjs.dev/lib/fs/libmjs_fs.mjs))
 - `src-mjs.dev/lib/db/` — 1p `node:sqlite` database helpers ([`libmjs_sqlite.mjs`](src-mjs.dev/lib/db/libmjs_sqlite.mjs))
 - `src-mjs.dev/lib/git/` — 1p `git` CLI repository helpers ([`libmjs_git.mjs`](src-mjs.dev/lib/git/libmjs_git.mjs))
+- `src-mjs.dev/lib/runtime/` — single-instance script & Node runtime lock machinery ([`libmjs_single_instance.mjs`](src-mjs.dev/lib/runtime/libmjs_single_instance.mjs))
 - `src-mjs.dev/lib/logger/` — `ChalkPack` 2p isomorphic logger ([`libmjs_logger.mjs`](src-mjs.dev/lib/logger/libmjs_logger.mjs), [`libmjs_ChalkPack.mjs`](src-mjs.dev/lib/logger/libmjs_ChalkPack.mjs), [`index.mjs`](src-mjs.dev/lib/logger/index.mjs))
 - `src-mjs.testing/` — Node built-in behavioral test suites (`npm test`)
