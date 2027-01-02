@@ -22,7 +22,9 @@
     "./identity": "./src-mjs.dev/lib/identity/libmjs_object_identity.mjs",
     "./object-identity": "./src-mjs.dev/lib/identity/libmjs_object_identity.mjs",
     "./runtime": "./src-mjs.dev/lib/runtime/libmjs_single_instance.mjs",
-    "./single-instance": "./src-mjs.dev/lib/runtime/libmjs_single_instance.mjs"
+    "./single-instance": "./src-mjs.dev/lib/runtime/libmjs_single_instance.mjs",
+    "./tree": "./src-mjs.dev/lib/tree/libmjs_ClusterTree.mjs",
+    "./cluster-tree": "./src-mjs.dev/lib/tree/libmjs_ClusterTree.mjs"
   },
   "scripts": {
     "test": "node --test src-mjs.testing/*.test.mjs"
